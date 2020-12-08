@@ -9,3 +9,4 @@
 | 05 | [Binary Boarding](https://adventofcode.com/2020/day/5) | ⭐⭐ |
 | 06 | [Custom Customs](https://adventofcode.com/2020/day/6) | ⭐⭐ |
 | 07 | [Handy Haversacks](https://adventofcode.com/2020/day/7) | ⭐⭐ |
+| 08 | [Handheld Halting](https://adventofcode.com/2020/day/8) | ⭐⭐ |
