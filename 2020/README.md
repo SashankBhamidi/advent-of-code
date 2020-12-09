@@ -10,3 +10,4 @@
 | 06 | [Custom Customs](https://adventofcode.com/2020/day/6) | ⭐⭐ |
 | 07 | [Handy Haversacks](https://adventofcode.com/2020/day/7) | ⭐⭐ |
 | 08 | [Handheld Halting](https://adventofcode.com/2020/day/8) | ⭐⭐ |
+| 09 | [Encoding Error](https://adventofcode.com/2020/day/9) | ⭐⭐ |
