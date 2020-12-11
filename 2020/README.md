@@ -12,3 +12,4 @@
 | 08 | [Handheld Halting](https://adventofcode.com/2020/day/8) | ⭐⭐ |
 | 09 | [Encoding Error](https://adventofcode.com/2020/day/9) | ⭐⭐ |
 | 10 | [Adapter Array](https://adventofcode.com/2020/day/10) | ⭐⭐ |
+| 11 | [Seating System](https://adventofcode.com/2020/day/11) | ⭐⭐ |
