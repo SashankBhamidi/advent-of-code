@@ -22,3 +22,4 @@
 | 18 | [Operation Order](https://adventofcode.com/2020/day/18) | ⭐⭐ |
 | 19 | [Monster Messages](https://adventofcode.com/2020/day/19) | ⭐⭐ |
 | 20 | [Jurassic Jigsaw](https://adventofcode.com/2020/day/20) | ⭐⭐ |
+| 21 | [Allergen Assessment](https://adventofcode.com/2020/day/21) | ⭐⭐ |
