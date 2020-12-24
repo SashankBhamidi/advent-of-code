@@ -25,3 +25,4 @@
 | 21 | [Allergen Assessment](https://adventofcode.com/2020/day/21) | ⭐⭐ |
 | 22 | [Crab Combat](https://adventofcode.com/2020/day/22) | ⭐⭐ |
 | 23 | [Crab Cups](https://adventofcode.com/2020/day/23) | ⭐⭐ |
+| 24 | [Lobby Layout](https://adventofcode.com/2020/day/24) | ⭐⭐ |
