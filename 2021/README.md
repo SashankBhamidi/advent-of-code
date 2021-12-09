@@ -10,3 +10,4 @@
 | 06 | [Lanternfish](https://adventofcode.com/2021/day/6) | ⭐⭐ |
 | 07 | [The Treachery of Whales](https://adventofcode.com/2021/day/7) | ⭐⭐ |
 | 08 | [Seven Segment Search](https://adventofcode.com/2021/day/8) | ⭐⭐ |
+| 09 | [Smoke Basin](https://adventofcode.com/2021/day/9) | ⭐⭐ |
