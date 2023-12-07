@@ -8,3 +8,4 @@
 | 04 | [Scratchcards](https://adventofcode.com/2023/day/4) | ⭐⭐ |
 | 05 | [If You Give A Seed A Fertilizer](https://adventofcode.com/2023/day/5) | ⭐⭐ |
 | 06 | [Wait For It](https://adventofcode.com/2023/day/6) | ⭐⭐ |
+| 07 | [Camel Cards](https://adventofcode.com/2023/day/7) | ⭐⭐ |
