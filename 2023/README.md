@@ -17,3 +17,4 @@
 | 13 | [Point of Incidence](https://adventofcode.com/2023/day/13) | ⭐⭐ |
 | 14 | [Parabolic Reflector Dish](https://adventofcode.com/2023/day/14) | ⭐⭐ |
 | 15 | [Lens Library](https://adventofcode.com/2023/day/15) | ⭐⭐ |
+| 16 | [The Floor Will Be Lava](https://adventofcode.com/2023/day/16) | ⭐⭐ |
