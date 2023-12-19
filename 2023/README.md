@@ -20,3 +20,4 @@
 | 16 | [The Floor Will Be Lava](https://adventofcode.com/2023/day/16) | ⭐⭐ |
 | 17 | [Clumsy Crucible](https://adventofcode.com/2023/day/17) | ⭐⭐ |
 | 18 | [Lavaduct Lagoon](https://adventofcode.com/2023/day/18) | ⭐⭐ |
+| 19 | [Aplenty](https://adventofcode.com/2023/day/19) | ⭐⭐ |
