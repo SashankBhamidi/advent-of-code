@@ -21,3 +21,4 @@
 | 17 | [Clumsy Crucible](https://adventofcode.com/2023/day/17) | ⭐⭐ |
 | 18 | [Lavaduct Lagoon](https://adventofcode.com/2023/day/18) | ⭐⭐ |
 | 19 | [Aplenty](https://adventofcode.com/2023/day/19) | ⭐⭐ |
+| 20 | [Pulse Propagation](https://adventofcode.com/2023/day/20) | ⭐⭐ |
