@@ -23,3 +23,4 @@
 | 19 | [Aplenty](https://adventofcode.com/2023/day/19) | ⭐⭐ |
 | 20 | [Pulse Propagation](https://adventofcode.com/2023/day/20) | ⭐⭐ |
 | 21 | [Step Counter](https://adventofcode.com/2023/day/21) | ⭐⭐ |
+| 22 | [Sand Slabs](https://adventofcode.com/2023/day/22) | ⭐⭐ |
