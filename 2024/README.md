@@ -24,3 +24,4 @@
 | 20 | [Race Condition](https://adventofcode.com/2024/day/20) | ⭐⭐ |
 | 21 | [Keypad Conundrum](https://adventofcode.com/2024/day/21) | ⭐⭐ |
 | 22 | [Monkey Market](https://adventofcode.com/2024/day/22) | ⭐⭐ |
+| 23 | [LAN Party](https://adventofcode.com/2024/day/23) | ⭐⭐ |
