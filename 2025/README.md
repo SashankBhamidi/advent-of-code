@@ -3,3 +3,4 @@
 | Day | Puzzle | Stars |
 |----:|--------|:-----:|
 | 01 | [Secret Entrance](https://adventofcode.com/2025/day/1) | ⭐⭐ |
+| 02 | [Gift Shop](https://adventofcode.com/2025/day/2) | ⭐⭐ |
