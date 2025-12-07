@@ -8,3 +8,4 @@
 | 04 | [Printing Department](https://adventofcode.com/2025/day/4) | ⭐⭐ |
 | 05 | [Cafeteria](https://adventofcode.com/2025/day/5) | ⭐⭐ |
 | 06 | [Trash Compactor](https://adventofcode.com/2025/day/6) | ⭐⭐ |
+| 07 | [Laboratories](https://adventofcode.com/2025/day/7) | ⭐⭐ |
