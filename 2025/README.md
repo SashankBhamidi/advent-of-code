@@ -13,3 +13,4 @@
 | 09 | [Movie Theater](https://adventofcode.com/2025/day/9) | ⭐⭐ |
 | 10 | [Factory](https://adventofcode.com/2025/day/10) | ⭐⭐ |
 | 11 | [Reactor](https://adventofcode.com/2025/day/11) | ⭐⭐ |
+| 12 | [Christmas Tree Farm](https://adventofcode.com/2025/day/12) | ⭐⭐ |
