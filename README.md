@@ -7,3 +7,4 @@ My [Advent of Code](https://adventofcode.com/) solutions in Python.
 | Day | Puzzle | Stars |
 |----:|--------|:-----:|
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐⭐ |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐⭐ |
