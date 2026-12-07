@@ -8,3 +8,4 @@
 | 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐⭐ |
 | 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐⭐ |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐⭐ |
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐⭐ |
