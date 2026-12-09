@@ -10,3 +10,4 @@
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐⭐ |
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐⭐ |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ |
+| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ |
