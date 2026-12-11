@@ -12,3 +12,4 @@
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐⭐ |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐⭐ |
